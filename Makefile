@@ -1,20 +1,16 @@
-#THEOS_PACKAGE_SCHEME=rootless
+export ARCHS = arm64 arm64e
+export TARGET = iphone:clang:26.5:15.0
 
-ARCHS = arm64 arm64e
+ROOTLESS ?= 0
 INSTALL_TARGET_PROCESSES = SpringBoard
-TARGET := iphone:clang:17.2:14.5
+export PACKAGE_VERSION = 3.0.0
 
-PACKAGE_VERSION = 2.0.2
+ifeq ($(ROOTLESS),1)
+	export THEOS_PACKAGE_SCHEME = rootless
+endif
 
 include $(THEOS)/makefiles/common.mk
 
-TWEAK_NAME = Analog
-
-Analog_PRIVATE_FRAMEWORKS = MaterialKit SpringBoard SpringBoardFoundation
-Analog_FILES = $(shell find Sources/Analog -name '*.swift') $(shell find Sources/AnalogC -name '*.m' -o -name '*.c' -o -name '*.mm' -o -name '*.cpp')
-Analog_SWIFTFLAGS = -ISources/AnalogC/include
-Analog_CFLAGS = -fobjc-arc -ISources/AnalogC/include
-
-include $(THEOS_MAKE_PATH)/tweak.mk
-SUBPROJECTS += analogprefs
+SUBPROJECTS += Analog
+SUBPROJECTS += AnalogPrefs
 include $(THEOS_MAKE_PATH)/aggregate.mk

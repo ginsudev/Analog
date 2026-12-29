@@ -1,0 +1,4 @@
+module AnalogPrefsC {
+    umbrella "."
+    export *
+}

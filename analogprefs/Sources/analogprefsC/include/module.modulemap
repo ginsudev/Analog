@@ -1,4 +1,0 @@
-module analogprefsC {
-    umbrella "."
-    export *
-}
