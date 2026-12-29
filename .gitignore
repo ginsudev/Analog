@@ -1,8 +1,21 @@
 .DS_Store
-/.build
-/Packages
-/*.xcodeproj
-xcuserdata/
 
+# SwiftPM
+.build
+.swiftpm
+.netrc
+.swift-version
+
+# Theos
 .theos
-/packages
+packages/
+
+# Xcode
+*.xcodeproj
+xcuserdata/
+DerivedData/
+
+# Editor / SourceKit
+.sourcekit-lsp/
+.vscode/
+compile_commands.json

@@ -1,0 +1,20 @@
+/*
+  Localizable.strings
+  AnalogPrefs
+*/
+
+"APPEARANCE" = "Appearance";
+"FACE" = "Clock face";
+"HANDS" = "Hands";
+"THEME_FOOTER" = "To add your own, put them in %1$@ or %2$@.";
+"TINT" = "Tint the clock face";
+"TINT_DESC" = "Use one colour instead of the theme's own.";
+"TINT_COLOR" = "Tint colour";
+"BORDER" = "Border";
+"BORDER_DESC" = "Draw a ring around the clock.";
+"BORDER_WIDTH" = "Border width";
+"BORDER_COLOR" = "Border colour";
+"BLUR" = "Blurred background";
+"BLUR_DESC" = "Blur the wallpaper behind the clock.";
+"IN_FRONT" = "Keep in front of wallpaper";
+"IN_FRONT_DESC" = "Stop the depth effect from covering the clock.";

@@ -1,9 +1,9 @@
 Package: com.ginsu.analog
 Name: Analog
-Version: 0.0.1
+Version: 3.0.0
 Architecture: iphoneos-arm
-Description: An analog clock on the lock screen
+Description: An analog clock on the Lock Screen
 Maintainer: Ginsu
 Author: Ginsu
 Section: Tweaks
-Depends: dev.theos.orion14, firmware (>= 14.0), com.ginsu.gscore, preferenceloader, com.ginsu.comet
+Depends: firmware (>= 16.0), preferenceloader, com.ginsu.comet (>= 2.0.1), com.ginsu.gscore (>= 2.0.4)
