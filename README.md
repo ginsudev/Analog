@@ -4,7 +4,8 @@ An analog clock on the Lock Screen, for iOS 15 and later.
 
 <p>
   <img src="Screenshots/minimal.png" width="240" alt="The Minimal clock face on the Lock Screen">
-  <img src="Screenshots/roman.png" width="240" alt="The Roman clock face with a yellow tint, a green border and a blurred background">
+  <img src="Screenshots/cool.png" width="240" alt="The Cool clock face with a blurred background">
+  <img src="Screenshots/roman.png" width="240" alt="The Roman clock face with a white border and a blurred background">
 </p>
 
 ## Features
