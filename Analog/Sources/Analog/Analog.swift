@@ -16,8 +16,13 @@ public final class AnalogTweak: NSObject {
         PreferenceManager.shared.loadSettings()
         guard PreferenceManager.shared.settings.isEnabled else { return }
 
-        ClockHooks.activate()
         TimerHooks.activate()
+        guard #available(iOS 16.0, *) else {
+            DateViewHooks.activate()
+            return
+        }
+
+        ClockHooks.activate()
         if PreferenceManager.shared.settings.isAlwaysInFront {
             DepthHooks.activate()
         }

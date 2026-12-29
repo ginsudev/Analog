@@ -1,5 +1,5 @@
 export ARCHS = arm64 arm64e
-export TARGET = iphone:clang:26.5:16.0
+export TARGET = iphone:clang:26.5:15.0
 
 ROOTLESS ?= 0
 INSTALL_TARGET_PROCESSES = SpringBoard

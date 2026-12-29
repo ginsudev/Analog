@@ -1,6 +1,6 @@
 # Analog
 
-An analog clock on the Lock Screen, for iOS 16 and later.
+An analog clock on the Lock Screen, for iOS 15 and later.
 
 <p>
   <img src="Screenshots/minimal.png" width="240" alt="The Minimal clock face on the Lock Screen">
@@ -13,7 +13,7 @@ An analog clock on the Lock Screen, for iOS 16 and later.
 - **Always-On display.** The clock keeps time there too, without its second hand.
 - **Themes.** Choose from the Cool, Minimal and Roman faces, or add your own.
 - **Appearance.** Tint the face, add a border or blur the wallpaper behind it.
-- **Depth effect.** Works as usual, or you can keep the clock in front of the wallpaper.
+- **Depth effect.** Works as usual, or you can keep the clock in front of the wallpaper (iOS 16 and later).
 
 ## Themes
 

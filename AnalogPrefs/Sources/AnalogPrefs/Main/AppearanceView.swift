@@ -19,7 +19,9 @@ struct AppearanceView: View {
             tintSection
             borderSection
             blurSection
-            depthSection
+            if #available(iOS 16.0, *) {
+                depthSection
+            }
         }
         .navigationTitle(Copy.appearance)
         .toolbar {

@@ -32,10 +32,21 @@ NS_ASSUME_NONNULL_BEGIN
 @interface SBFLockScreenDateViewController : UIViewController
 @end
 
+/// iOS 15's digital clock, with the date below it. Later versions keep it, but draw the clock with the classes above.
+@interface SBFLockScreenDateView : UIView
+@property (nonatomic, strong, nullable) NSDate *date;
+@property (nonatomic) double alignmentPercent;
+- (nullable UIView *)_timeLabel;
+@end
+
+@interface CSCoverSheetViewController : UIViewController
+- (nullable SBFLockScreenDateView *)dateView;
+@end
+
 /// The Lock Screen itself.
 @interface CSCoverSheetView : UIView
 @property (nonatomic, strong, nullable) UIView *dateView;
-@property (nonatomic, readonly, nullable) UIView *wallpaperFloatingLayerContainerView; // The wallpaper's subject, for the depth effect
+@property (nonatomic, readonly, nullable) UIView *wallpaperFloatingLayerContainerView; // iOS 16+. The wallpaper's subject, for the depth effect
 @end
 
 #pragma mark - Materials
