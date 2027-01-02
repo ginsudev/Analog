@@ -25,6 +25,10 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, readonly, nullable) BSUIVibrancyEffectView *timeVibrancyEffectView; // iOS 18+. Before, the clock shares `vibrancyEffectView` with the date
 @end
 
+@interface CSProminentDisplayViewController : UIViewController
+@property (null_resettable, nonatomic, strong) CSProminentDisplayView *view;
+@end
+
 /// Decides where the clock, the date and the widgets go.
 @interface CSProminentLayoutController : NSObject
 @end

@@ -36,21 +36,19 @@ final class ClockHooks {
         }
     }
 
-    /// Stops the clock blending into the wallpaper, which would remove its colours.
-    @ClassHook("CSProminentDisplayView", type: CSProminentDisplayView.self)
-    final class CSProminentDisplayView_Hook {
+    @ClassHook("CSProminentDisplayViewController", type: CSProminentDisplayViewController.self)
+    final class CSProminentDisplayViewController_Hook {
 
-        @Hook("layoutSubviews")
-        func layoutSubviews() {
-            orig.layoutSubviews()
-            let effectView: BSUIVibrancyEffectView?
+        /// Stops the clock blending into the wallpaper, which would remove its colours.
+        /// iOS turns it back on here each time the wallpaper's colours change.
+        @Hook("_updateViewColors")
+        func updateViewColors() {
+            orig.updateViewColors()
             if #available(iOS 18.0, *) {
-                effectView = target.timeVibrancyEffectView
+                target.view.timeVibrancyEffectView?.isEnabled = false
             } else {
-                effectView = target.vibrancyEffectView
+                target.view.vibrancyEffectView?.isEnabled = false
             }
-            guard let effectView, effectView.isEnabled else { return }
-            effectView.isEnabled = false
         }
     }
 }
